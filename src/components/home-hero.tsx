@@ -27,7 +27,7 @@ export function HomeHero() {
           <div className="portrait-frame">
             <div className="portrait-placeholder">
               <span className="portrait-initials">HA</span>
-              <span className="portrait-instruction">Add your portrait<br />public/images/haider-ali.jpg</span>
+              <span className="portrait-instruction">Add your portrait<br /></span>
             </div>
             <div className="portrait-caption"><span>BASED IN</span><strong>{profile.location}</strong></div>
           </div>
